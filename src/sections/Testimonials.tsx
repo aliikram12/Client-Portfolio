@@ -44,6 +44,14 @@ const Testimonials = () => {
       quote: 'The guest posts Usman secured for us were on top-tier sites that really moved the needle for our SEO. Quality work every time, delivered on schedule. A true professional.',
       rating: 5,
     },
+    {
+      image: testimonial4,
+      name: 'Ali Ikram',
+      role: 'Founder',
+      company: 'HitPaw',
+      quote: 'The guest posts Usman secured for us were on top-tier sites that really moved the needle for our SEO. Quality work every time, delivered on schedule. A true professional.',
+      rating: 5,
+    },
   ];
 
   const nextTestimonial = () => {
